@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript."
+title: "All-Class Competition Loss in Lightweight Fine-Grained Point-Cloud Recognition"
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Xianning
+    affiliation: "School of Information Science and Engineering, Lanzhou University"
+  - family-names: Tang
+    given-names: Haoyuan
+    affiliation: "School of Information Science and Engineering, Lanzhou University"
+  - family-names: Qiao
+    given-names: Liang
+    affiliation: "School of Information Science and Engineering, Lanzhou University"
+year: 2026
+version: 1.0.0
+repository-code: "https://github.com/CACO3hardness/all-class-competition-loss"
+url: "https://github.com/CACO3hardness/all-class-competition-loss"
+abstract: >-
+  Analysis code and frozen prediction files for a diagnostic benchmark of
+  all-class competition loss in lightweight fine-grained point-cloud
+  recognition.

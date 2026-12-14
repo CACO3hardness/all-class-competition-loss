@@ -1,0 +1,13 @@
+Item,Value
+Dataset,FG3D Chair
+Classes,33
+Points per object,1024
+Training objects,7786
+Validation objects,1669
+Internal test objects,1669
+Official test objects,1930
+Architectures,PointNet++ SSG; DGCNN
+Seeds per architecture,3
+Training duration,150 epochs
+Checkpoint selection,Validation macro-F1
+Minimum class support for confusion eligibility,≥ 20

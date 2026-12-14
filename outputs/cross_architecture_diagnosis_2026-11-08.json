@@ -1,0 +1,375 @@
+{
+  "models": {
+    "pointnet2_ssg": {
+      "seeds": [
+        {
+          "seed": 0,
+          "overall_accuracy": 0.793289394847214,
+          "macro_f1": 0.7285936424189099,
+          "balanced_accuracy": 0.6958665908235216,
+          "errors": 345
+        },
+        {
+          "seed": 1,
+          "overall_accuracy": 0.7855002995805872,
+          "macro_f1": 0.7255767702328793,
+          "balanced_accuracy": 0.6992635035518989,
+          "errors": 358
+        },
+        {
+          "seed": 2,
+          "overall_accuracy": 0.78070701018574,
+          "macro_f1": 0.7014707514431014,
+          "balanced_accuracy": 0.6736496113948562,
+          "errors": 366
+        }
+      ],
+      "mean": {
+        "overall_accuracy": 0.786498901537847,
+        "macro_f1": 0.7185470546982969,
+        "balanced_accuracy": 0.689593235256759,
+        "errors": 356.3333333333333
+      }
+    },
+    "dgcnn": {
+      "seeds": [
+        {
+          "seed": 0,
+          "overall_accuracy": 0.7896944278010785,
+          "macro_f1": 0.7042713313336029,
+          "balanced_accuracy": 0.6646860968934634,
+          "errors": 351
+        },
+        {
+          "seed": 1,
+          "overall_accuracy": 0.7944877171959257,
+          "macro_f1": 0.6979768223638779,
+          "balanced_accuracy": 0.6680147527011737,
+          "errors": 343
+        },
+        {
+          "seed": 2,
+          "overall_accuracy": 0.8004793289394847,
+          "macro_f1": 0.6974315405317373,
+          "balanced_accuracy": 0.6636438966838397,
+          "errors": 333
+        }
+      ],
+      "mean": {
+        "overall_accuracy": 0.7948871579788296,
+        "macro_f1": 0.6998932314097394,
+        "balanced_accuracy": 0.6654482487594923,
+        "errors": 342.3333333333333
+      }
+    }
+  },
+  "stable_counts": {
+    "pointnet2_ssg": 25,
+    "dgcnn": 18,
+    "common": 14
+  },
+  "spearman": 0.7450233161471591,
+  "top20_overlap": 15,
+  "common_stable_directions": [
+    [
+      "ball",
+      "armchair"
+    ],
+    [
+      "captain",
+      "armchair"
+    ],
+    [
+      "captain",
+      "vertical_back"
+    ],
+    [
+      "club",
+      "easy"
+    ],
+    [
+      "dining",
+      "straight"
+    ],
+    [
+      "high",
+      "straight"
+    ],
+    [
+      "ladder_back",
+      "dining"
+    ],
+    [
+      "ladder_back",
+      "straight"
+    ],
+    [
+      "ladder_back",
+      "vertical_back"
+    ],
+    [
+      "longue",
+      "armchair"
+    ],
+    [
+      "morris",
+      "armchair"
+    ],
+    [
+      "morris",
+      "easy"
+    ],
+    [
+      "rex",
+      "dining"
+    ],
+    [
+      "vertical_back",
+      "straight"
+    ]
+  ],
+  "target_directions": [
+    {
+      "direction": "armchair->ball",
+      "support": 237,
+      "pointnet2_ssg_mean": 0.021097046413502112,
+      "pointnet2_ssg_seeds": [
+        0.02531645569620253,
+        0.016877637130801686,
+        0.02109704641350211
+      ],
+      "pointnet2_ssg_ci95": [
+        0.004219409282700422,
+        0.03938115330520394
+      ],
+      "dgcnn_mean": 0.012658227848101264,
+      "dgcnn_seeds": [
+        0.012658227848101266,
+        0.008438818565400843,
+        0.016877637130801686
+      ],
+      "dgcnn_ci95": [
+        0.004219409282700422,
+        0.02531645569620253
+      ]
+    },
+    {
+      "direction": "ball->armchair",
+      "support": 34,
+      "pointnet2_ssg_mean": 0.3137254901960784,
+      "pointnet2_ssg_seeds": [
+        0.3235294117647059,
+        0.2647058823529412,
+        0.35294117647058826
+      ],
+      "pointnet2_ssg_ci95": [
+        0.17647058823529413,
+        0.47058823529411764
+      ],
+      "dgcnn_mean": 0.2450980392156863,
+      "dgcnn_seeds": [
+        0.3235294117647059,
+        0.17647058823529413,
+        0.23529411764705882
+      ],
+      "dgcnn_ci95": [
+        0.12745098039215685,
+        0.3627450980392157
+      ]
+    },
+    {
+      "direction": "armchair->easy",
+      "support": 237,
+      "pointnet2_ssg_mean": 0.030942334739803096,
+      "pointnet2_ssg_seeds": [
+        0.029535864978902954,
+        0.029535864978902954,
+        0.03375527426160337
+      ],
+      "pointnet2_ssg_ci95": [
+        0.014064697609001406,
+        0.05063291139240506
+      ],
+      "dgcnn_mean": 0.04641350210970464,
+      "dgcnn_seeds": [
+        0.04219409282700422,
+        0.046413502109704644,
+        0.05063291139240506
+      ],
+      "dgcnn_ci95": [
+        0.02109704641350211,
+        0.07172995780590717
+      ]
+    },
+    {
+      "direction": "easy->armchair",
+      "support": 148,
+      "pointnet2_ssg_mean": 0.05180180180180181,
+      "pointnet2_ssg_seeds": [
+        0.05405405405405406,
+        0.04054054054054054,
+        0.060810810810810814
+      ],
+      "pointnet2_ssg_ci95": [
+        0.02027027027027027,
+        0.08558558558558559
+      ],
+      "dgcnn_mean": 0.04729729729729729,
+      "dgcnn_seeds": [
+        0.0472972972972973,
+        0.0472972972972973,
+        0.0472972972972973
+      ],
+      "dgcnn_ci95": [
+        0.02027027027027027,
+        0.07657657657657657
+      ]
+    },
+    {
+      "direction": "armchair->morris",
+      "support": 237,
+      "pointnet2_ssg_mean": 0.011251758087201124,
+      "pointnet2_ssg_seeds": [
+        0.008438818565400843,
+        0.016877637130801686,
+        0.008438818565400843
+      ],
+      "pointnet2_ssg_ci95": [
+        0.0028129395218002813,
+        0.02390998593530239
+      ],
+      "dgcnn_mean": 0.0014064697609001405,
+      "dgcnn_seeds": [
+        0.004219409282700422,
+        0.0,
+        0.0
+      ],
+      "dgcnn_ci95": [
+        0.0,
+        0.004219409282700422
+      ]
+    },
+    {
+      "direction": "morris->armchair",
+      "support": 23,
+      "pointnet2_ssg_mean": 0.2898550724637681,
+      "pointnet2_ssg_seeds": [
+        0.34782608695652173,
+        0.21739130434782608,
+        0.30434782608695654
+      ],
+      "pointnet2_ssg_ci95": [
+        0.13043478260869565,
+        0.463768115942029
+      ],
+      "dgcnn_mean": 0.2898550724637681,
+      "dgcnn_seeds": [
+        0.2608695652173913,
+        0.30434782608695654,
+        0.30434782608695654
+      ],
+      "dgcnn_ci95": [
+        0.13043478260869565,
+        0.4782608695652174
+      ]
+    },
+    {
+      "direction": "ball->high",
+      "support": 34,
+      "pointnet2_ssg_mean": 0.00980392156862745,
+      "pointnet2_ssg_seeds": [
+        0.029411764705882353,
+        0.0,
+        0.0
+      ],
+      "pointnet2_ssg_ci95": [
+        0.0,
+        0.029411764705882353
+      ],
+      "dgcnn_mean": 0.0,
+      "dgcnn_seeds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dgcnn_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "direction": "high->ball",
+      "support": 38,
+      "pointnet2_ssg_mean": 0.03508771929824561,
+      "pointnet2_ssg_seeds": [
+        0.05263157894736842,
+        0.02631578947368421,
+        0.02631578947368421
+      ],
+      "pointnet2_ssg_ci95": [
+        0.0,
+        0.09649122807017543
+      ],
+      "dgcnn_mean": 0.05263157894736842,
+      "dgcnn_seeds": [
+        0.05263157894736842,
+        0.05263157894736842,
+        0.05263157894736842
+      ],
+      "dgcnn_ci95": [
+        0.0,
+        0.13157894736842105
+      ]
+    },
+    {
+      "direction": "easy->morris",
+      "support": 148,
+      "pointnet2_ssg_mean": 0.0045045045045045045,
+      "pointnet2_ssg_seeds": [
+        0.0,
+        0.006756756756756757,
+        0.006756756756756757
+      ],
+      "pointnet2_ssg_ci95": [
+        0.0,
+        0.01126126126126126
+      ],
+      "dgcnn_mean": 0.009009009009009009,
+      "dgcnn_seeds": [
+        0.006756756756756757,
+        0.006756756756756757,
+        0.013513513513513514
+      ],
+      "dgcnn_ci95": [
+        0.0,
+        0.024774774774774775
+      ]
+    },
+    {
+      "direction": "morris->easy",
+      "support": 23,
+      "pointnet2_ssg_mean": 0.08695652173913043,
+      "pointnet2_ssg_seeds": [
+        0.13043478260869565,
+        0.08695652173913043,
+        0.043478260869565216
+      ],
+      "pointnet2_ssg_ci95": [
+        0.0,
+        0.2028985507246377
+      ],
+      "dgcnn_mean": 0.07246376811594203,
+      "dgcnn_seeds": [
+        0.08695652173913043,
+        0.043478260869565216,
+        0.08695652173913043
+      ],
+      "dgcnn_ci95": [
+        0.0,
+        0.15942028985507245
+      ]
+    }
+  ],
+  "report": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\outputs\\cross_architecture_diagnosis_2026-11-08.md",
+  "stable_direction_csv": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\outputs\\cross_architecture_stable_directions_2026-11-08.csv"
+}

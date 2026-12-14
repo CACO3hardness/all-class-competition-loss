@@ -1,0 +1,5 @@
+Architecture,Evaluation,Margin AUC,Exact pair BA,Gap
+PointNet++,Internal,0.968,73.89%,22.93 pp
+DGCNN,Internal,0.967,73.46%,23.25 pp
+PointNet++,External,0.970,74.01%,22.96 pp
+DGCNN,External,0.968,73.83%,22.93 pp

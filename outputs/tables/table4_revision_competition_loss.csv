@@ -1,0 +1,5 @@
+Architecture,Evaluation,Restricted pair BA (%),Full 33-class pair BA (%),Competition loss (pp),95% CI (pp),Validation-threshold gain (pp)
+PointNet++,Internal test,88.55,73.89,14.66,"[13.78, 15.52]",1.51
+PointNet++,Official held-out test,89.17,74.01,15.16,"[14.39, 15.90]",1.55
+DGCNN,Internal test,88.82,73.46,15.35,"[14.48, 16.31]",1.39
+DGCNN,Official held-out test,89.23,73.83,15.40,"[14.63, 16.15]",1.42

@@ -1,0 +1,7 @@
+Model set,Evaluation,Selected alpha,OA change (pp),Macro-F1 change (pp),Balanced-accuracy change (pp),Pair full-BA change (pp),Competition-loss change (pp)
+PointNet++ single models,Internal test,1.40,−6.33,−7.54,+7.43,−4.31,+6.33
+PointNet++ single models,Official held-out test,1.40,+0.10,−4.83,+4.00,−3.04,+5.20
+DGCNN single models,Internal test,1.32,−4.63,−3.99,+10.04,−2.07,+4.39
+DGCNN single models,Official held-out test,1.32,+1.05,−1.54,+6.94,−3.01,+4.37
+Ordinary 6 ensemble,Internal test,1.30,−6.23,−8.18,+10.42,−4.19,+6.13
+Ordinary 6 ensemble,Official held-out test,1.30,+0.21,−4.87,+4.67,−2.91,+5.09

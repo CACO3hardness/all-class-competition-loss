@@ -1,0 +1,7 @@
+method,split,oa_percent
+Ordinary 6,Internal,80.22768124625524
+Conditional 3,Internal,79.56860395446374
+Mixed 6,Internal,79.38885560215698
+Ordinary 6,Held-out,78.3419689119171
+Conditional 3,Held-out,78.39378238341969
+Mixed 6,Held-out,78.44559585492227

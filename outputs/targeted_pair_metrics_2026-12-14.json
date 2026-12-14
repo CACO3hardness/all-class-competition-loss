@@ -1,0 +1,54 @@
+{
+  "csv": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\outputs\\targeted_pair_metrics_2026-12-14.csv",
+  "summary_csv": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\outputs\\targeted_pair_metrics_summary_2026-12-14.csv",
+  "summary": [
+    {
+      "split": "internal_test",
+      "method": "ordinary6",
+      "full_ba": 0.7526353959405789,
+      "restricted_ba": 0.8921260066302164,
+      "competition_loss": 0.13949061068963736,
+      "outside_class_rate": 0.17093913009306033
+    },
+    {
+      "split": "internal_test",
+      "method": "targeted3",
+      "full_ba": 0.7326747643012812,
+      "restricted_ba": 0.876613026616212,
+      "competition_loss": 0.14393826231493081,
+      "outside_class_rate": 0.1834401105759452
+    },
+    {
+      "split": "internal_test",
+      "method": "mixed6",
+      "full_ba": 0.7373317647570914,
+      "restricted_ba": 0.8840969690971154,
+      "competition_loss": 0.14676520434002405,
+      "outside_class_rate": 0.17992241450876098
+    },
+    {
+      "split": "official_test",
+      "method": "ordinary6",
+      "full_ba": 0.7540625,
+      "restricted_ba": 0.895,
+      "competition_loss": 0.1409375,
+      "outside_class_rate": 0.1775
+    },
+    {
+      "split": "official_test",
+      "method": "targeted3",
+      "full_ba": 0.7359374999999999,
+      "restricted_ba": 0.8915625,
+      "competition_loss": 0.155625,
+      "outside_class_rate": 0.1890625
+    },
+    {
+      "split": "official_test",
+      "method": "mixed6",
+      "full_ba": 0.7478125,
+      "restricted_ba": 0.8934375000000001,
+      "competition_loss": 0.145625,
+      "outside_class_rate": 0.1803125
+    }
+  ]
+}

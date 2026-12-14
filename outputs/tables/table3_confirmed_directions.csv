@@ -1,0 +1,8 @@
+Direction,PN Internal (%),DG Internal (%),PN External (%),DG External (%),Confirmed Architecture
+ball -> armchair,31.4,24.5,15.0,14.3,PN++ and DGCNN
+captain -> armchair,20.2,22.2,16.0,18.7,PN++ and DGCNN
+dining -> straight,9.4,10.5,15.0,11.7,PN++
+ladder_back -> dining,13.9,27.8,20.7,22.7,PN++ and DGCNN
+longue -> armchair,13.7,12.3,11.7,12.0,PN++ and DGCNN
+morris -> armchair,29.0,29.0,35.3,40.7,PN++ and DGCNN
+morris -> easy,8.7,7.2,14.7,17.3,PN++

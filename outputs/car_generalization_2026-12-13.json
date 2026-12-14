@@ -1,0 +1,51 @@
+{
+  "dataset": "FG3D Car",
+  "seeds_per_architecture": 5,
+  "selection_split": "validation",
+  "evaluation_split": "official test",
+  "stable_direction_counts": {
+    "pointnet2_ssg": 20,
+    "dgcnn": 15
+  },
+  "common_direction_count": 13,
+  "common_directions": [
+    "coupe->racer",
+    "coupe->sedan",
+    "jeep->suv",
+    "jeep->wagon",
+    "muscle->sedan",
+    "racer->coupe",
+    "racer->sports",
+    "sports->racer",
+    "sports->sedan",
+    "suv->jeep",
+    "suv->wagon",
+    "wagon->jeep",
+    "wagon->suv"
+  ],
+  "summary": [
+    {
+      "architecture": "pointnet2_ssg",
+      "direction_count": 13,
+      "full_ba": 0.7083076923076923,
+      "restricted_ba": 0.8717692307692307,
+      "competition_loss": 0.16346153846153846,
+      "outside_class_rate": 0.18592307692307694,
+      "recovered_rate": 0.16384615384615386,
+      "recovered_among_outside": 0.8833841916043579
+    },
+    {
+      "architecture": "dgcnn",
+      "direction_count": 13,
+      "full_ba": 0.6988461538461538,
+      "restricted_ba": 0.8598461538461538,
+      "competition_loss": 0.161,
+      "outside_class_rate": 0.18646153846153848,
+      "recovered_rate": 0.16092307692307692,
+      "recovered_among_outside": 0.8576014741004815
+    }
+  ],
+  "per_seed_csv": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\github_repo\\all-class-competition-loss\\outputs\\car_generalization_per_seed_2026-12-13.csv",
+  "summary_csv": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\github_repo\\all-class-competition-loss\\outputs\\car_generalization_summary_2026-12-13.csv",
+  "stable_csv": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\github_repo\\all-class-competition-loss\\outputs\\car_generalization_stable_directions_2026-12-13.csv"
+}

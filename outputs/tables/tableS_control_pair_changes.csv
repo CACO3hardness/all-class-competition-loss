@@ -1,0 +1,33 @@
+Evaluation,Pair,Ordinary 6 full BA (%),Mixed 6 full BA (%),Full BA change (pp),Ordinary 6 competition loss (pp),Mixed 6 competition loss (pp),Competition-loss change (pp),Conditional 3 competition loss (pp)
+Internal test,armchair-ball,72.87,72.45,−0.42,9.90,8.64,−1.26,10.11
+Internal test,armchair-captain,75.28,73.34,−1.94,10.45,10.87,+0.42,10.45
+Internal test,armchair-easy,86.37,85.27,−1.10,8.48,9.46,+0.97,9.03
+Internal test,armchair-longue,71.46,72.04,+0.58,15.27,13.99,−1.29,12.85
+Internal test,armchair-morris,73.89,73.47,−0.42,6.12,6.54,+0.42,5.70
+Internal test,ball-high,70.20,70.20,+0.00,25.70,25.70,+0.00,27.17
+Internal test,captain-vertical_back,75.57,73.16,−2.41,20.96,22.47,+1.52,22.02
+Internal test,club-easy,83.49,82.81,−0.68,6.95,6.90,−0.05,7.24
+Internal test,dining-ladder_back,63.10,61.17,−1.93,20.89,20.89,+0.00,20.05
+Internal test,dining-rex,74.67,74.13,−0.54,14.15,12.51,−1.64,12.24
+Internal test,dining-straight,76.53,76.20,−0.33,11.99,12.43,+0.44,11.56
+Internal test,easy-morris,73.34,72.66,−0.68,21.64,22.31,+0.68,21.64
+Internal test,high-straight,81.99,82.21,+0.21,12.75,12.53,−0.21,12.75
+Internal test,ladder_back-straight,68.98,67.81,−1.17,17.76,18.94,+1.17,15.41
+Internal test,ladder_back-vertical_back,71.53,69.25,−2.28,12.80,14.19,+1.39,10.52
+Internal test,straight-vertical_back,84.95,84.27,−0.68,7.38,8.28,+0.89,6.94
+Official held-out test,armchair-ball,77.50,77.00,−0.50,11.00,10.00,−1.00,11.00
+Official held-out test,armchair-captain,71.00,70.00,−1.00,11.50,12.50,+1.00,15.50
+Official held-out test,armchair-easy,81.50,82.50,+1.00,9.00,8.50,−0.50,9.00
+Official held-out test,armchair-longue,76.00,75.00,−1.00,14.00,15.50,+1.50,16.50
+Official held-out test,armchair-morris,64.00,65.00,+1.00,10.00,9.50,−0.50,10.00
+Official held-out test,ball-high,77.50,77.00,−0.50,22.00,22.00,−0.00,24.00
+Official held-out test,captain-vertical_back,70.50,69.50,−1.00,17.50,19.50,+2.00,19.50
+Official held-out test,club-easy,80.50,82.00,+1.50,11.50,10.00,−1.50,9.00
+Official held-out test,dining-ladder_back,70.50,69.50,−1.00,12.00,13.00,+1.00,13.50
+Official held-out test,dining-rex,78.50,77.50,−1.00,17.50,18.50,+1.00,17.00
+Official held-out test,dining-straight,79.50,78.50,−1.00,8.50,8.50,+0.00,8.00
+Official held-out test,easy-morris,59.50,61.50,+2.00,29.00,25.00,−4.00,25.50
+Official held-out test,high-straight,85.00,85.00,+0.00,11.00,11.00,+0.00,11.00
+Official held-out test,ladder_back-straight,75.00,75.00,+0.00,17.50,18.50,+1.00,18.00
+Official held-out test,ladder_back-vertical_back,75.50,75.50,+0.00,16.50,17.00,+0.50,16.50
+Official held-out test,straight-vertical_back,84.50,84.50,+0.00,7.00,6.50,−0.50,7.00

@@ -1,0 +1,37 @@
+{
+  "dataset": "FG3D",
+  "category": "Car",
+  "num_points": 1024,
+  "validation_fraction": 0.15,
+  "validation_seed": 0,
+  "class_to_idx": {
+    "armored": 0,
+    "atv": 1,
+    "bus": 2,
+    "cabriolet": 3,
+    "coupe": 4,
+    "formula": 5,
+    "jeep": 6,
+    "limousine": 7,
+    "microbus": 8,
+    "muscle": 9,
+    "pickup": 10,
+    "racer": 11,
+    "retro": 12,
+    "scooter": 13,
+    "sedan": 14,
+    "sports": 15,
+    "suv": 16,
+    "tricycle": 17,
+    "truck": 18,
+    "wagon": 19
+  },
+  "num_objects": 8325,
+  "num_train": 5958,
+  "num_val": 1052,
+  "num_test": 1315,
+  "split_source": {
+    "train": "C:\\Users\\24347\\Downloads\\Car_off_train.txt",
+    "test": "C:\\Users\\24347\\Downloads\\Car_off_test.txt"
+  }
+}

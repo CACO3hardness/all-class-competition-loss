@@ -1,0 +1,40 @@
+{
+  "seed": 5,
+  "parameters": 1668961,
+  "best_epoch": 139,
+  "best_val_selection_macro_f1": 0.785774076410242,
+  "selection_labels": [
+    0,
+    1,
+    2,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    24,
+    25,
+    26,
+    28
+  ],
+  "validation_at_best": {
+    "loss": 0.7588841785158383,
+    "overall_accuracy": 0.8010784901138406,
+    "macro_f1": 0.7627849579706671,
+    "selection_macro_f1": 0.785774076410242,
+    "balanced_accuracy": 0.7485335706403918
+  },
+  "test_once": {
+    "loss": 0.7768882310197623,
+    "overall_accuracy": 0.7831036548831636,
+    "macro_f1": 0.7180402813908138,
+    "selection_macro_f1": 0.7684766685644353,
+    "balanced_accuracy": 0.6914684389668426
+  }
+}

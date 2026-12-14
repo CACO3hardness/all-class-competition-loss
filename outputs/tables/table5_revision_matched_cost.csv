@@ -1,0 +1,9 @@
+Evaluation,Ensemble,Restricted BA (%),Full 33-class BA (%),Competition loss (pp),OA change vs Ordinary 6,95% CI,Fixes/harms,Confirmed-direction errors
+Internal test,Ordinary 6,89.21,75.26,13.95,,,,baseline
+Internal test,Targeted 3,87.66,73.27,14.39,,,,baseline
+Internal test,Targeted Mixed 6,88.41,73.73,14.68,−0.84 pp,"[−1.68, −0.06]",15/29,58 -> 62
+Internal test,Random Mixed 6,88.57,74.40,14.16,−0.84 pp,"[−1.50, −0.18]",9/23,58 -> 55
+Official held-out test,Ordinary 6,89.50,75.41,14.09,,,,baseline
+Official held-out test,Targeted 3,89.16,73.59,15.56,,,,baseline
+Official held-out test,Targeted Mixed 6,89.34,74.78,14.56,−0.10 pp,"[−0.67, +0.47]",15/17,86 -> 90
+Official held-out test,Random Mixed 6,89.41,75.31,14.09,+0.10 pp,"[−0.52, +0.73]",19/17,86 -> 88

@@ -1,0 +1,1564 @@
+{
+  "protocol": "clean 70/15/15; probe fit on train, selected on val, evaluated on internal test",
+  "pairs": [
+    "armchair-ball",
+    "armchair-captain",
+    "armchair-easy",
+    "armchair-longue",
+    "armchair-morris",
+    "ball-high",
+    "captain-vertical_back",
+    "club-easy",
+    "dining-ladder_back",
+    "dining-rex",
+    "dining-straight",
+    "easy-morris",
+    "high-straight",
+    "ladder_back-straight",
+    "ladder_back-vertical_back",
+    "straight-vertical_back"
+  ],
+  "architectures": [
+    "pointnet2_ssg",
+    "dgcnn"
+  ],
+  "rows": [
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-ball",
+      "layer": "sa1",
+      "test_auc": 0.586373790022338,
+      "test_balanced_accuracy": 0.5266815586994291,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-ball",
+      "layer": "sa2",
+      "test_auc": 0.8056589724497394,
+      "test_balanced_accuracy": 0.7159344750558452,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-ball",
+      "layer": "sa3",
+      "test_auc": 0.9574336063539339,
+      "test_balanced_accuracy": 0.8591461901216182,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-ball",
+      "layer": "head",
+      "test_auc": 0.9754281459419212,
+      "test_balanced_accuracy": 0.8360635393397866,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-ball",
+      "layer": "geometry",
+      "test_auc": 0.9061801935964259,
+      "test_balanced_accuracy": 0.8589600397120873,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-captain",
+      "layer": "sa1",
+      "test_auc": 0.702467715125943,
+      "test_balanced_accuracy": 0.6705024932873034,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-captain",
+      "layer": "sa2",
+      "test_auc": 0.5443037974683544,
+      "test_balanced_accuracy": 0.5214806290755658,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-captain",
+      "layer": "sa3",
+      "test_auc": 0.9613860120189235,
+      "test_balanced_accuracy": 0.8968162639048716,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-captain",
+      "layer": "head",
+      "test_auc": 0.9649661168648511,
+      "test_balanced_accuracy": 0.8876102800153434,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-captain",
+      "layer": "geometry",
+      "test_auc": 0.8131952435749904,
+      "test_balanced_accuracy": 0.7972765630993479,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-easy",
+      "layer": "sa1",
+      "test_auc": 0.8394058615577603,
+      "test_balanced_accuracy": 0.7492587524233094,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-easy",
+      "layer": "sa2",
+      "test_auc": 0.8964249059185768,
+      "test_balanced_accuracy": 0.8214306078230129,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-easy",
+      "layer": "sa3",
+      "test_auc": 0.9875983578515224,
+      "test_balanced_accuracy": 0.9379490249743414,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-easy",
+      "layer": "head",
+      "test_auc": 0.989736572015053,
+      "test_balanced_accuracy": 0.9506072528224427,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-easy",
+      "layer": "geometry",
+      "test_auc": 0.9673280875812521,
+      "test_balanced_accuracy": 0.9037661078800319,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-longue",
+      "layer": "sa1",
+      "test_auc": 0.7763291139240507,
+      "test_balanced_accuracy": 0.7191983122362868,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-longue",
+      "layer": "sa2",
+      "test_auc": 0.7978481012658228,
+      "test_balanced_accuracy": 0.7468565400843882,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-longue",
+      "layer": "sa3",
+      "test_auc": 0.9704641350210971,
+      "test_balanced_accuracy": 0.8860126582278481,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-longue",
+      "layer": "head",
+      "test_auc": 0.9755274261603375,
+      "test_balanced_accuracy": 0.8702320675105486,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-longue",
+      "layer": "geometry",
+      "test_auc": 0.8846835443037975,
+      "test_balanced_accuracy": 0.7785021097046414,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-morris",
+      "layer": "sa1",
+      "test_auc": 0.6749220326545589,
+      "test_balanced_accuracy": 0.5633828655292606,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-morris",
+      "layer": "sa2",
+      "test_auc": 0.5532929737662814,
+      "test_balanced_accuracy": 0.5528343423225096,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-morris",
+      "layer": "sa3",
+      "test_auc": 0.9266189689965143,
+      "test_balanced_accuracy": 0.8056319941295176,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-morris",
+      "layer": "head",
+      "test_auc": 0.9535864978902954,
+      "test_balanced_accuracy": 0.804989910108237,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "armchair-morris",
+      "layer": "geometry",
+      "test_auc": 0.872317006053935,
+      "test_balanced_accuracy": 0.8159970647587599,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ball-high",
+      "layer": "sa1",
+      "test_auc": 0.8204334365325078,
+      "test_balanced_accuracy": 0.7654798761609907,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ball-high",
+      "layer": "sa2",
+      "test_auc": 0.9543343653250773,
+      "test_balanced_accuracy": 0.8769349845201238,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ball-high",
+      "layer": "sa3",
+      "test_auc": 0.9814241486068112,
+      "test_balanced_accuracy": 0.9442724458204335,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ball-high",
+      "layer": "head",
+      "test_auc": 0.9744582043343654,
+      "test_balanced_accuracy": 0.9589783281733746,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ball-high",
+      "layer": "geometry",
+      "test_auc": 0.8962848297213621,
+      "test_balanced_accuracy": 0.8885448916408669,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "captain-vertical_back",
+      "layer": "sa1",
+      "test_auc": 0.7884199134199135,
+      "test_balanced_accuracy": 0.7306547619047619,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "captain-vertical_back",
+      "layer": "sa2",
+      "test_auc": 0.6231060606060607,
+      "test_balanced_accuracy": 0.5576298701298701,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "captain-vertical_back",
+      "layer": "sa3",
+      "test_auc": 0.9786255411255411,
+      "test_balanced_accuracy": 0.9411525974025974,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "captain-vertical_back",
+      "layer": "head",
+      "test_auc": 0.9791666666666666,
+      "test_balanced_accuracy": 0.9607683982683983,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "captain-vertical_back",
+      "layer": "geometry",
+      "test_auc": 0.8406385281385281,
+      "test_balanced_accuracy": 0.7850378787878788,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "club-easy",
+      "layer": "sa1",
+      "test_auc": 0.654719937328633,
+      "test_balanced_accuracy": 0.6127105366235801,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "club-easy",
+      "layer": "sa2",
+      "test_auc": 0.6243634939287114,
+      "test_balanced_accuracy": 0.599686643164904,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "club-easy",
+      "layer": "sa3",
+      "test_auc": 0.9506462984723855,
+      "test_balanced_accuracy": 0.8473854289071681,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "club-easy",
+      "layer": "head",
+      "test_auc": 0.9669016842929887,
+      "test_balanced_accuracy": 0.9154915785350568,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "club-easy",
+      "layer": "geometry",
+      "test_auc": 0.7210144927536232,
+      "test_balanced_accuracy": 0.661036036036036,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-ladder_back",
+      "layer": "sa1",
+      "test_auc": 0.6690821256038647,
+      "test_balanced_accuracy": 0.5815217391304348,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-ladder_back",
+      "layer": "sa2",
+      "test_auc": 0.6820652173913044,
+      "test_balanced_accuracy": 0.6286231884057971,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-ladder_back",
+      "layer": "sa3",
+      "test_auc": 0.9033816425120773,
+      "test_balanced_accuracy": 0.7826086956521738,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-ladder_back",
+      "layer": "head",
+      "test_auc": 0.9293478260869565,
+      "test_balanced_accuracy": 0.8351449275362319,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-ladder_back",
+      "layer": "geometry",
+      "test_auc": 0.8067632850241546,
+      "test_balanced_accuracy": 0.7445652173913043,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-rex",
+      "layer": "sa1",
+      "test_auc": 0.6534212401995724,
+      "test_balanced_accuracy": 0.6539558089807556,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-rex",
+      "layer": "sa2",
+      "test_auc": 0.7548111190306487,
+      "test_balanced_accuracy": 0.6976122594440485,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-rex",
+      "layer": "sa3",
+      "test_auc": 0.9485032074126871,
+      "test_balanced_accuracy": 0.8936208125445474,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-rex",
+      "layer": "head",
+      "test_auc": 0.9522451888809693,
+      "test_balanced_accuracy": 0.8717925873129009,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-rex",
+      "layer": "geometry",
+      "test_auc": 0.9191019244476123,
+      "test_balanced_accuracy": 0.8501425516749821,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-straight",
+      "layer": "sa1",
+      "test_auc": 0.8450737077813024,
+      "test_balanced_accuracy": 0.7718557566710207,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-straight",
+      "layer": "sa2",
+      "test_auc": 0.8203955961933197,
+      "test_balanced_accuracy": 0.7303601418175033,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-straight",
+      "layer": "sa3",
+      "test_auc": 0.9623064004478448,
+      "test_balanced_accuracy": 0.8972989363687256,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-straight",
+      "layer": "head",
+      "test_auc": 0.962539652920321,
+      "test_balanced_accuracy": 0.8918641537600298,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "dining-straight",
+      "layer": "geometry",
+      "test_auc": 0.8981619705168875,
+      "test_balanced_accuracy": 0.8109022205635379,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "easy-morris",
+      "layer": "sa1",
+      "test_auc": 0.8240305522914219,
+      "test_balanced_accuracy": 0.7464747356051704,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "easy-morris",
+      "layer": "sa2",
+      "test_auc": 0.9071680376028202,
+      "test_balanced_accuracy": 0.8150705052878966,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "easy-morris",
+      "layer": "sa3",
+      "test_auc": 0.9964747356051704,
+      "test_balanced_accuracy": 0.9763513513513513,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "easy-morris",
+      "layer": "head",
+      "test_auc": 0.9920681551116333,
+      "test_balanced_accuracy": 0.9261163337250293,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "easy-morris",
+      "layer": "geometry",
+      "test_auc": 0.9794359576968272,
+      "test_balanced_accuracy": 0.9343419506462984,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "high-straight",
+      "layer": "sa1",
+      "test_auc": 0.8293426699796702,
+      "test_balanced_accuracy": 0.7492658685339959,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "high-straight",
+      "layer": "sa2",
+      "test_auc": 0.9260221368872825,
+      "test_balanced_accuracy": 0.836796927942173,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "high-straight",
+      "layer": "sa3",
+      "test_auc": 0.9794443189518862,
+      "test_balanced_accuracy": 0.9736842105263157,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "high-straight",
+      "layer": "head",
+      "test_auc": 0.9754913033657104,
+      "test_balanced_accuracy": 0.9736842105263157,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "high-straight",
+      "layer": "geometry",
+      "test_auc": 0.9631804833973346,
+      "test_balanced_accuracy": 0.9433589338152247,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ladder_back-straight",
+      "layer": "sa1",
+      "test_auc": 0.727587029089175,
+      "test_balanced_accuracy": 0.6972460658082975,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ladder_back-straight",
+      "layer": "sa2",
+      "test_auc": 0.8352408202193611,
+      "test_balanced_accuracy": 0.7538149737720553,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ladder_back-straight",
+      "layer": "sa3",
+      "test_auc": 0.9642346208869814,
+      "test_balanced_accuracy": 0.8662970910824987,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ladder_back-straight",
+      "layer": "head",
+      "test_auc": 0.9634000953743443,
+      "test_balanced_accuracy": 0.90051263710062,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ladder_back-straight",
+      "layer": "geometry",
+      "test_auc": 0.869933237958989,
+      "test_balanced_accuracy": 0.769969003338102,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ladder_back-vertical_back",
+      "layer": "sa1",
+      "test_auc": 0.6148313492063493,
+      "test_balanced_accuracy": 0.5560515873015873,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ladder_back-vertical_back",
+      "layer": "sa2",
+      "test_auc": 0.5570436507936508,
+      "test_balanced_accuracy": 0.4990079365079365,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ladder_back-vertical_back",
+      "layer": "sa3",
+      "test_auc": 0.9642857142857144,
+      "test_balanced_accuracy": 0.8715277777777778,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ladder_back-vertical_back",
+      "layer": "head",
+      "test_auc": 0.9558531746031746,
+      "test_balanced_accuracy": 0.84375,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "ladder_back-vertical_back",
+      "layer": "geometry",
+      "test_auc": 0.6919642857142857,
+      "test_balanced_accuracy": 0.5982142857142857,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "straight-vertical_back",
+      "layer": "sa1",
+      "test_auc": 0.6429337829552422,
+      "test_balanced_accuracy": 0.6279506437768241,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "straight-vertical_back",
+      "layer": "sa2",
+      "test_auc": 0.7375843041079092,
+      "test_balanced_accuracy": 0.6735323421213979,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "straight-vertical_back",
+      "layer": "sa3",
+      "test_auc": 0.9765098099325566,
+      "test_balanced_accuracy": 0.9258315450643777,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "straight-vertical_back",
+      "layer": "head",
+      "test_auc": 0.9749770079705702,
+      "test_balanced_accuracy": 0.9056560392397303,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "pair": "straight-vertical_back",
+      "layer": "geometry",
+      "test_auc": 0.844995401594114,
+      "test_balanced_accuracy": 0.7682211833231147,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-ball",
+      "layer": "edge1",
+      "test_auc": 0.9332340531149168,
+      "test_balanced_accuracy": 0.8611317944899479,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-ball",
+      "layer": "edge2",
+      "test_auc": 0.9442789774137503,
+      "test_balanced_accuracy": 0.9010920824025812,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-ball",
+      "layer": "edge3",
+      "test_auc": 0.9543310995284189,
+      "test_balanced_accuracy": 0.8863862000496401,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-ball",
+      "layer": "edge4",
+      "test_auc": 0.9583023082650781,
+      "test_balanced_accuracy": 0.8779473814842392,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-ball",
+      "layer": "projection",
+      "test_auc": 0.9678580292876644,
+      "test_balanced_accuracy": 0.9179697195333829,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-ball",
+      "layer": "head",
+      "test_auc": 0.9674857284686027,
+      "test_balanced_accuracy": 0.9179697195333829,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-ball",
+      "layer": "geometry",
+      "test_auc": 0.9061801935964259,
+      "test_balanced_accuracy": 0.8589600397120873,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-captain",
+      "layer": "edge1",
+      "test_auc": 0.8443933000895026,
+      "test_balanced_accuracy": 0.747602608362102,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-captain",
+      "layer": "edge2",
+      "test_auc": 0.7663981588032222,
+      "test_balanced_accuracy": 0.7151898734177216,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-captain",
+      "layer": "edge3",
+      "test_auc": 0.8478455440480757,
+      "test_balanced_accuracy": 0.7665899501342539,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-captain",
+      "layer": "edge4",
+      "test_auc": 0.8832630098452884,
+      "test_balanced_accuracy": 0.7922899884925201,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-captain",
+      "layer": "projection",
+      "test_auc": 0.9433576269019307,
+      "test_balanced_accuracy": 0.8517453011123897,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-captain",
+      "layer": "head",
+      "test_auc": 0.9432297660145761,
+      "test_balanced_accuracy": 0.8517453011123897,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-captain",
+      "layer": "geometry",
+      "test_auc": 0.8131952435749904,
+      "test_balanced_accuracy": 0.7972765630993479,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-easy",
+      "layer": "edge1",
+      "test_auc": 0.9737142205496636,
+      "test_balanced_accuracy": 0.9071444862584104,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-easy",
+      "layer": "edge2",
+      "test_auc": 0.9745980157372562,
+      "test_balanced_accuracy": 0.9088265480670544,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-easy",
+      "layer": "edge3",
+      "test_auc": 0.9795586725966472,
+      "test_balanced_accuracy": 0.9155833048238111,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-easy",
+      "layer": "edge4",
+      "test_auc": 0.9765081537233435,
+      "test_balanced_accuracy": 0.9181063975367774,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-easy",
+      "layer": "projection",
+      "test_auc": 0.9848329342000228,
+      "test_balanced_accuracy": 0.9358393203329912,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-easy",
+      "layer": "head",
+      "test_auc": 0.9848614437222033,
+      "test_balanced_accuracy": 0.9358393203329912,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-easy",
+      "layer": "geometry",
+      "test_auc": 0.9673280875812521,
+      "test_balanced_accuracy": 0.9037661078800319,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-longue",
+      "layer": "edge1",
+      "test_auc": 0.9253164556962026,
+      "test_balanced_accuracy": 0.8385864978902954,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-longue",
+      "layer": "edge2",
+      "test_auc": 0.9287763713080169,
+      "test_balanced_accuracy": 0.8343670886075949,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-longue",
+      "layer": "edge3",
+      "test_auc": 0.9395780590717299,
+      "test_balanced_accuracy": 0.8670253164556962,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-longue",
+      "layer": "edge4",
+      "test_auc": 0.9326582278481013,
+      "test_balanced_accuracy": 0.8670253164556962,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-longue",
+      "layer": "projection",
+      "test_auc": 0.9639662447257384,
+      "test_balanced_accuracy": 0.8767932489451478,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-longue",
+      "layer": "head",
+      "test_auc": 0.9639662447257384,
+      "test_balanced_accuracy": 0.8767932489451478,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-longue",
+      "layer": "geometry",
+      "test_auc": 0.8846835443037975,
+      "test_balanced_accuracy": 0.7785021097046414,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-morris",
+      "layer": "edge1",
+      "test_auc": 0.8433314988075583,
+      "test_balanced_accuracy": 0.7577508713997432,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-morris",
+      "layer": "edge2",
+      "test_auc": 0.8273711245643002,
+      "test_balanced_accuracy": 0.7163823151715282,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-morris",
+      "layer": "edge3",
+      "test_auc": 0.8686479545037608,
+      "test_balanced_accuracy": 0.800587048248028,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-morris",
+      "layer": "edge4",
+      "test_auc": 0.885158686479545,
+      "test_balanced_accuracy": 0.7963676389653275,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-morris",
+      "layer": "projection",
+      "test_auc": 0.9198312236286919,
+      "test_balanced_accuracy": 0.8385617317923317,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-morris",
+      "layer": "head",
+      "test_auc": 0.9198312236286919,
+      "test_balanced_accuracy": 0.8385617317923317,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "armchair-morris",
+      "layer": "geometry",
+      "test_auc": 0.872317006053935,
+      "test_balanced_accuracy": 0.8159970647587599,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ball-high",
+      "layer": "edge1",
+      "test_auc": 0.9388544891640865,
+      "test_balanced_accuracy": 0.901702786377709,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ball-high",
+      "layer": "edge2",
+      "test_auc": 0.9504643962848297,
+      "test_balanced_accuracy": 0.9295665634674922,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ball-high",
+      "layer": "edge3",
+      "test_auc": 0.9582043343653251,
+      "test_balanced_accuracy": 0.903250773993808,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ball-high",
+      "layer": "edge4",
+      "test_auc": 0.9636222910216717,
+      "test_balanced_accuracy": 0.9311145510835913,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ball-high",
+      "layer": "projection",
+      "test_auc": 0.9636222910216719,
+      "test_balanced_accuracy": 0.9442724458204335,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ball-high",
+      "layer": "head",
+      "test_auc": 0.9636222910216719,
+      "test_balanced_accuracy": 0.9442724458204335,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ball-high",
+      "layer": "geometry",
+      "test_auc": 0.8962848297213621,
+      "test_balanced_accuracy": 0.8885448916408669,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "captain-vertical_back",
+      "layer": "edge1",
+      "test_auc": 0.9264069264069263,
+      "test_balanced_accuracy": 0.8038419913419914,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "captain-vertical_back",
+      "layer": "edge2",
+      "test_auc": 0.8582251082251082,
+      "test_balanced_accuracy": 0.7619047619047619,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "captain-vertical_back",
+      "layer": "edge3",
+      "test_auc": 0.957521645021645,
+      "test_balanced_accuracy": 0.9054383116883117,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "captain-vertical_back",
+      "layer": "edge4",
+      "test_auc": 0.9415584415584416,
+      "test_balanced_accuracy": 0.9232954545454546,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "captain-vertical_back",
+      "layer": "projection",
+      "test_auc": 0.9661796536796536,
+      "test_balanced_accuracy": 0.9429112554112554,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "captain-vertical_back",
+      "layer": "head",
+      "test_auc": 0.9661796536796536,
+      "test_balanced_accuracy": 0.9429112554112554,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "captain-vertical_back",
+      "layer": "geometry",
+      "test_auc": 0.8406385281385281,
+      "test_balanced_accuracy": 0.7850378787878788,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "club-easy",
+      "layer": "edge1",
+      "test_auc": 0.9105953779866823,
+      "test_balanced_accuracy": 0.7773697610654133,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "club-easy",
+      "layer": "edge2",
+      "test_auc": 0.9343909126517822,
+      "test_balanced_accuracy": 0.8348511555033294,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "club-easy",
+      "layer": "edge3",
+      "test_auc": 0.9191147669408539,
+      "test_balanced_accuracy": 0.8392087739913827,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "club-easy",
+      "layer": "edge4",
+      "test_auc": 0.8960047003525263,
+      "test_balanced_accuracy": 0.8112025068546809,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "club-easy",
+      "layer": "projection",
+      "test_auc": 0.9630826478652565,
+      "test_balanced_accuracy": 0.9019780650215432,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "club-easy",
+      "layer": "head",
+      "test_auc": 0.962984723854289,
+      "test_balanced_accuracy": 0.9019780650215432,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "club-easy",
+      "layer": "geometry",
+      "test_auc": 0.7210144927536232,
+      "test_balanced_accuracy": 0.661036036036036,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-ladder_back",
+      "layer": "edge1",
+      "test_auc": 0.8360507246376812,
+      "test_balanced_accuracy": 0.7777777777777778,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-ladder_back",
+      "layer": "edge2",
+      "test_auc": 0.8704710144927537,
+      "test_balanced_accuracy": 0.788647342995169,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-ladder_back",
+      "layer": "edge3",
+      "test_auc": 0.875,
+      "test_balanced_accuracy": 0.8079710144927537,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-ladder_back",
+      "layer": "edge4",
+      "test_auc": 0.8484299516908212,
+      "test_balanced_accuracy": 0.8073671497584541,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-ladder_back",
+      "layer": "projection",
+      "test_auc": 0.9178743961352657,
+      "test_balanced_accuracy": 0.8182367149758454,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-ladder_back",
+      "layer": "head",
+      "test_auc": 0.9181763285024155,
+      "test_balanced_accuracy": 0.8182367149758454,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-ladder_back",
+      "layer": "geometry",
+      "test_auc": 0.8067632850241546,
+      "test_balanced_accuracy": 0.7445652173913043,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-rex",
+      "layer": "edge1",
+      "test_auc": 0.8118317890235209,
+      "test_balanced_accuracy": 0.689504632929437,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-rex",
+      "layer": "edge2",
+      "test_auc": 0.8952245188880968,
+      "test_balanced_accuracy": 0.8147719173200285,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-rex",
+      "layer": "edge3",
+      "test_auc": 0.9317533856022808,
+      "test_balanced_accuracy": 0.8475588025659302,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-rex",
+      "layer": "edge4",
+      "test_auc": 0.9682822523164647,
+      "test_balanced_accuracy": 0.8883642195295796,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-rex",
+      "layer": "projection",
+      "test_auc": 0.9689950106913756,
+      "test_balanced_accuracy": 0.9209729151817534,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-rex",
+      "layer": "head",
+      "test_auc": 0.9689950106913756,
+      "test_balanced_accuracy": 0.9209729151817534,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-rex",
+      "layer": "geometry",
+      "test_auc": 0.9191019244476123,
+      "test_balanced_accuracy": 0.8501425516749821,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-straight",
+      "layer": "edge1",
+      "test_auc": 0.8777757044224669,
+      "test_balanced_accuracy": 0.7968837469677179,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-straight",
+      "layer": "edge2",
+      "test_auc": 0.9126236238104123,
+      "test_balanced_accuracy": 0.8316383653666729,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-straight",
+      "layer": "edge3",
+      "test_auc": 0.9579679044597874,
+      "test_balanced_accuracy": 0.893147042358649,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-straight",
+      "layer": "edge4",
+      "test_auc": 0.9556353797350251,
+      "test_balanced_accuracy": 0.9104543758163837,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-straight",
+      "layer": "projection",
+      "test_auc": 0.9773278596753125,
+      "test_balanced_accuracy": 0.9319136032841948,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-straight",
+      "layer": "head",
+      "test_auc": 0.9773278596753125,
+      "test_balanced_accuracy": 0.9319136032841948,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "dining-straight",
+      "layer": "geometry",
+      "test_auc": 0.8981619705168875,
+      "test_balanced_accuracy": 0.8109022205635379,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "easy-morris",
+      "layer": "edge1",
+      "test_auc": 0.9682726204465335,
+      "test_balanced_accuracy": 0.9106933019976499,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "easy-morris",
+      "layer": "edge2",
+      "test_auc": 0.9717978848413631,
+      "test_balanced_accuracy": 0.8923325499412456,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "easy-morris",
+      "layer": "edge3",
+      "test_auc": 0.9847238542890717,
+      "test_balanced_accuracy": 0.89762044653349,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "easy-morris",
+      "layer": "edge4",
+      "test_auc": 0.9867802585193889,
+      "test_balanced_accuracy": 0.9328730904817861,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "easy-morris",
+      "layer": "projection",
+      "test_auc": 0.9882491186839013,
+      "test_balanced_accuracy": 0.9613689776733255,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "easy-morris",
+      "layer": "head",
+      "test_auc": 0.9882491186839013,
+      "test_balanced_accuracy": 0.9613689776733255,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "easy-morris",
+      "layer": "geometry",
+      "test_auc": 0.9794359576968272,
+      "test_balanced_accuracy": 0.9343419506462984,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "high-straight",
+      "layer": "edge1",
+      "test_auc": 0.9736842105263158,
+      "test_balanced_accuracy": 0.9127512988479783,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "high-straight",
+      "layer": "edge2",
+      "test_auc": 0.9665687824711995,
+      "test_balanced_accuracy": 0.936638807318726,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "high-straight",
+      "layer": "edge3",
+      "test_auc": 0.9689405918229048,
+      "test_balanced_accuracy": 0.9277727580754461,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "high-straight",
+      "layer": "edge4",
+      "test_auc": 0.975943076575559,
+      "test_balanced_accuracy": 0.9387847300655071,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "high-straight",
+      "layer": "projection",
+      "test_auc": 0.9769595662977186,
+      "test_balanced_accuracy": 0.9672464422859723,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "high-straight",
+      "layer": "head",
+      "test_auc": 0.9769595662977186,
+      "test_balanced_accuracy": 0.9672464422859723,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "high-straight",
+      "layer": "geometry",
+      "test_auc": 0.9631804833973346,
+      "test_balanced_accuracy": 0.9433589338152247,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ladder_back-straight",
+      "layer": "edge1",
+      "test_auc": 0.9065331425846446,
+      "test_balanced_accuracy": 0.8149141630901288,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ladder_back-straight",
+      "layer": "edge2",
+      "test_auc": 0.9002145922746781,
+      "test_balanced_accuracy": 0.819206008583691,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ladder_back-straight",
+      "layer": "edge3",
+      "test_auc": 0.9413447782546495,
+      "test_balanced_accuracy": 0.8385193133047211,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ladder_back-straight",
+      "layer": "edge4",
+      "test_auc": 0.937172150691464,
+      "test_balanced_accuracy": 0.8940748688602767,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ladder_back-straight",
+      "layer": "projection",
+      "test_auc": 0.9575584167858847,
+      "test_balanced_accuracy": 0.8748807820696233,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ladder_back-straight",
+      "layer": "head",
+      "test_auc": 0.9576776347162613,
+      "test_balanced_accuracy": 0.8748807820696233,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ladder_back-straight",
+      "layer": "geometry",
+      "test_auc": 0.869933237958989,
+      "test_balanced_accuracy": 0.769969003338102,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ladder_back-vertical_back",
+      "layer": "edge1",
+      "test_auc": 0.7658730158730159,
+      "test_balanced_accuracy": 0.6810515873015872,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ladder_back-vertical_back",
+      "layer": "edge2",
+      "test_auc": 0.7973710317460319,
+      "test_balanced_accuracy": 0.6810515873015872,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ladder_back-vertical_back",
+      "layer": "edge3",
+      "test_auc": 0.8621031746031746,
+      "test_balanced_accuracy": 0.7713293650793651,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ladder_back-vertical_back",
+      "layer": "edge4",
+      "test_auc": 0.9094742063492064,
+      "test_balanced_accuracy": 0.8501984126984128,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ladder_back-vertical_back",
+      "layer": "projection",
+      "test_auc": 0.9454365079365079,
+      "test_balanced_accuracy": 0.839781746031746,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ladder_back-vertical_back",
+      "layer": "head",
+      "test_auc": 0.9451884920634921,
+      "test_balanced_accuracy": 0.839781746031746,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "ladder_back-vertical_back",
+      "layer": "geometry",
+      "test_auc": 0.6919642857142857,
+      "test_balanced_accuracy": 0.5982142857142857,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "straight-vertical_back",
+      "layer": "edge1",
+      "test_auc": 0.8689071122011036,
+      "test_balanced_accuracy": 0.7901977314530964,
+      "selected_c": 1.0
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "straight-vertical_back",
+      "layer": "edge2",
+      "test_auc": 0.8770309625996322,
+      "test_balanced_accuracy": 0.7901977314530964,
+      "selected_c": 0.1
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "straight-vertical_back",
+      "layer": "edge3",
+      "test_auc": 0.9425199264255059,
+      "test_balanced_accuracy": 0.870459074187615,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "straight-vertical_back",
+      "layer": "edge4",
+      "test_auc": 0.946351931330472,
+      "test_balanced_accuracy": 0.8686580318822807,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "straight-vertical_back",
+      "layer": "projection",
+      "test_auc": 0.9596873083997547,
+      "test_balanced_accuracy": 0.8965550275904353,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "straight-vertical_back",
+      "layer": "head",
+      "test_auc": 0.9595723482526057,
+      "test_balanced_accuracy": 0.8965550275904353,
+      "selected_c": 0.01
+    },
+    {
+      "architecture": "dgcnn",
+      "pair": "straight-vertical_back",
+      "layer": "geometry",
+      "test_auc": 0.844995401594114,
+      "test_balanced_accuracy": 0.7682211833231147,
+      "selected_c": 1.0
+    }
+  ],
+  "output_csv": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\outputs\\clean_layerwise_probe_2026-11-08.csv"
+}

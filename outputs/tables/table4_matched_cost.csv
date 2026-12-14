@@ -1,0 +1,7 @@
+Evaluation,Method,OA (%),Macro-F1,Balanced accuracy (%),Errors
+Internal,Ordinary 6,80.228,0.7467,71.322,330
+Internal,Conditional 3,79.569,0.7247,68.678,341
+Internal,Mixed 6,79.389,0.7237,68.864,344
+External,Ordinary 6,78.342,0.7780,73.985,418
+External,Conditional 3,78.394,0.7792,74.141,417
+External,Mixed 6,78.446,0.7815,74.303,416

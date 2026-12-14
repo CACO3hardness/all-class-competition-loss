@@ -1,0 +1,17 @@
+Pair,Prespecified,Exact direction,Architectures tested,BH-retained tests,Internal worst-seed errors,Official held-out worst-seed errors
+armchair-ball,Yes,ball -> armchair,2 (PN++ and DG),2 (PN++ and DG),pointnet2_ssg seed 2: 12/34,pointnet2_ssg seed 2: 18/100
+armchair-captain,No,captain -> armchair,2 (PN++ and DG),2 (PN++ and DG),dgcnn seed 0: 9/33,dgcnn seed 0: 13/50
+armchair-easy,Yes,None,0,0,,
+armchair-longue,No,longue -> armchair,2 (PN++ and DG),2 (PN++ and DG),pointnet2_ssg seed 0: 17/100,dgcnn seed 1: 14/100
+armchair-morris,Yes,morris -> armchair,2 (PN++ and DG),2 (PN++ and DG),pointnet2_ssg seed 0: 8/23,dgcnn seed 0: 23/50
+ball-high,Yes,None,0,0,,
+captain-vertical_back,No,captain -> vertical_back,2 (PN++ and DG),0,pointnet2_ssg seed 1: 3/33,pointnet2_ssg seed 0: 6/50
+club-easy,No,club -> easy,2 (PN++ and DG),0,pointnet2_ssg seed 2: 13/69,dgcnn seed 1: 14/100
+dining-ladder_back,No,ladder_back -> dining,2 (PN++ and DG),2 (PN++ and DG),dgcnn seed 2: 11/36,pointnet2_ssg seed 1: 13/50
+dining-rex,No,rex -> dining,2 (PN++ and DG),0,pointnet2_ssg seed 0: 7/61,pointnet2_ssg seed 0: 8/100
+dining-straight,No,dining -> straight,2 (PN++ and DG),1 (PN++),dgcnn seed 2: 12/92,pointnet2_ssg seed 1: 17/100
+easy-morris,Yes,morris -> easy,2 (PN++ and DG),1 (PN++),pointnet2_ssg seed 0: 3/23,dgcnn seed 1: 11/50
+high-straight,No,high -> straight,2 (PN++ and DG),0,pointnet2_ssg seed 0: 2/38,pointnet2_ssg seed 1: 4/100
+ladder_back-straight,No,ladder_back -> straight,2 (PN++ and DG),0,pointnet2_ssg seed 1: 6/36,pointnet2_ssg seed 1: 3/50
+ladder_back-vertical_back,No,ladder_back -> vertical_back,2 (PN++ and DG),0,pointnet2_ssg seed 2: 6/36,pointnet2_ssg seed 0: 3/50
+straight-vertical_back,No,vertical_back -> straight,2 (PN++ and DG),0,dgcnn seed 0: 18/112,dgcnn seed 0: 13/100

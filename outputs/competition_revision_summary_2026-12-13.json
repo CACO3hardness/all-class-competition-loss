@@ -1,0 +1,354 @@
+{
+  "selected_pairs": [
+    "armchair-ball",
+    "armchair-captain",
+    "armchair-easy",
+    "armchair-longue",
+    "armchair-morris",
+    "ball-high",
+    "captain-vertical_back",
+    "club-easy",
+    "dining-ladder_back",
+    "dining-rex",
+    "dining-straight",
+    "easy-morris",
+    "high-straight",
+    "ladder_back-straight",
+    "ladder_back-vertical_back",
+    "straight-vertical_back"
+  ],
+  "architecture_split_summary": [
+    {
+      "architecture": "pointnet2_ssg",
+      "split": "internal_test",
+      "full_ba": 0.7388704998526231,
+      "restricted_ba": 0.8854698600628566,
+      "zero_margin_ba": 0.8854698600628566,
+      "validation_threshold_ba": 0.900581639559376,
+      "competition_loss": 0.14659936021023348,
+      "validation_threshold_gain": 0.015111779496519463,
+      "pair_substitution_rate": 0.0782451035990097,
+      "third_class_rate": 0.18288439654836727,
+      "recovered_rate": 0.14648613557255236,
+      "recovered_among_third_class": 0.8009846253061235,
+      "unrecovered_rate": 0.1146433645748246,
+      "full_ba_ci_low": 0.7274504102810777,
+      "full_ba_ci_high": 0.749561055920924,
+      "restricted_ba_ci_low": 0.8764723474578758,
+      "restricted_ba_ci_high": 0.8941125020668385,
+      "competition_loss_ci_low": 0.13776492788783617,
+      "competition_loss_ci_high": 0.15520757881840844,
+      "recovered_rate_ci_low": 0.13753527418334183,
+      "recovered_rate_ci_high": 0.15503491124594468,
+      "third_class_rate_ci_low": 0.1728033013465784,
+      "third_class_rate_ci_high": 0.19196235620449095,
+      "pair_substitution_rate_ci_low": 0.07075612169370014,
+      "pair_substitution_rate_ci_high": 0.08614743249401696
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "split": "official_test",
+      "full_ba": 0.7401041666666667,
+      "restricted_ba": 0.8916666666666666,
+      "zero_margin_ba": 0.8916666666666666,
+      "validation_threshold_ba": 0.9071875,
+      "competition_loss": 0.1515625,
+      "validation_threshold_gain": 0.015520833333333343,
+      "pair_substitution_rate": 0.07208333333333333,
+      "third_class_rate": 0.18781250000000002,
+      "recovered_rate": 0.15145833333333333,
+      "recovered_among_third_class": 0.804476538099288,
+      "unrecovered_rate": 0.1084375,
+      "full_ba_ci_low": 0.7304166666666667,
+      "full_ba_ci_high": 0.7499557291666666,
+      "restricted_ba_ci_low": 0.8846875000000001,
+      "restricted_ba_ci_high": 0.8987005208333334,
+      "competition_loss_ci_low": 0.14385416666666667,
+      "competition_loss_ci_high": 0.15895833333333334,
+      "recovered_rate_ci_low": 0.14374479166666665,
+      "recovered_rate_ci_high": 0.15885416666666669,
+      "third_class_rate_ci_low": 0.17859114583333333,
+      "third_class_rate_ci_high": 0.19620052083333334,
+      "pair_substitution_rate_ci_low": 0.06692447916666666,
+      "pair_substitution_rate_ci_high": 0.0781796875
+    },
+    {
+      "architecture": "dgcnn",
+      "split": "internal_test",
+      "full_ba": 0.7346492261297053,
+      "restricted_ba": 0.8881980760924858,
+      "zero_margin_ba": 0.8881980760924858,
+      "validation_threshold_ba": 0.9021000228184836,
+      "competition_loss": 0.15354884996278048,
+      "validation_threshold_gain": 0.01390194672599779,
+      "pair_substitution_rate": 0.07761591290803137,
+      "third_class_rate": 0.18773486096226333,
+      "recovered_rate": 0.15332240068741815,
+      "recovered_among_third_class": 0.81146624750915,
+      "unrecovered_rate": 0.11202837318287656,
+      "full_ba_ci_low": 0.7234247783585431,
+      "full_ba_ci_high": 0.7461651147841226,
+      "restricted_ba_ci_low": 0.8792329145766441,
+      "restricted_ba_ci_high": 0.8965999803941441,
+      "competition_loss_ci_low": 0.1447611792859193,
+      "competition_loss_ci_high": 0.1630819732614126,
+      "recovered_rate_ci_low": 0.14454039124244106,
+      "recovered_rate_ci_high": 0.16260002606983506,
+      "third_class_rate_ci_low": 0.1778758998818514,
+      "third_class_rate_ci_high": 0.1974807853718807,
+      "pair_substitution_rate_ci_low": 0.06975407760597835,
+      "pair_substitution_rate_ci_high": 0.08455626200817452
+    },
+    {
+      "architecture": "dgcnn",
+      "split": "official_test",
+      "full_ba": 0.7383333333333333,
+      "restricted_ba": 0.8922916666666666,
+      "zero_margin_ba": 0.8922916666666666,
+      "validation_threshold_ba": 0.9064583333333333,
+      "competition_loss": 0.15395833333333334,
+      "validation_threshold_gain": 0.014166666666666654,
+      "pair_substitution_rate": 0.07229166666666666,
+      "third_class_rate": 0.189375,
+      "recovered_rate": 0.15385416666666665,
+      "recovered_among_third_class": 0.8093726509395139,
+      "unrecovered_rate": 0.10781249999999998,
+      "full_ba_ci_low": 0.7290078124999999,
+      "full_ba_ci_high": 0.7483333333333334,
+      "restricted_ba_ci_low": 0.8857786458333333,
+      "restricted_ba_ci_high": 0.899484375,
+      "competition_loss_ci_low": 0.14634895833333333,
+      "competition_loss_ci_high": 0.16146354166666665,
+      "recovered_rate_ci_low": 0.14624479166666668,
+      "recovered_rate_ci_high": 0.16140885416666667,
+      "third_class_rate_ci_low": 0.1809375,
+      "third_class_rate_ci_high": 0.19808072916666666,
+      "pair_substitution_rate_ci_low": 0.06603645833333333,
+      "pair_substitution_rate_ci_high": 0.07770833333333334
+    }
+  ],
+  "all_pair_summary": [
+    {
+      "architecture": "pointnet2_ssg",
+      "split": "internal_test",
+      "pair_count": 528,
+      "selected_pair_count": 16,
+      "all_mean_loss": 0.281270252934124,
+      "all_median_loss": 0.26321686642613995,
+      "all_q25_loss": 0.17064570393374742,
+      "all_q75_loss": 0.35933048433048437,
+      "selected_mean_loss": 0.1465993602102335,
+      "selected_percentile": 0.1875,
+      "all_pairs_at_or_above_selected": 429
+    },
+    {
+      "architecture": "pointnet2_ssg",
+      "split": "official_test",
+      "pair_count": 528,
+      "selected_pair_count": 16,
+      "all_mean_loss": 0.23058080808080808,
+      "all_median_loss": 0.21361111111111108,
+      "all_q25_loss": 0.1683333333333333,
+      "all_q75_loss": 0.27999999999999997,
+      "selected_mean_loss": 0.1515625,
+      "selected_percentile": 0.18181818181818182,
+      "all_pairs_at_or_above_selected": 432
+    },
+    {
+      "architecture": "dgcnn",
+      "split": "internal_test",
+      "pair_count": 528,
+      "selected_pair_count": 16,
+      "all_mean_loss": 0.30689717557285795,
+      "all_median_loss": 0.2692307692307693,
+      "all_q25_loss": 0.1756154323401159,
+      "all_q75_loss": 0.412202380952381,
+      "selected_mean_loss": 0.15354884996278045,
+      "selected_percentile": 0.19318181818181818,
+      "all_pairs_at_or_above_selected": 426
+    },
+    {
+      "architecture": "dgcnn",
+      "split": "official_test",
+      "pair_count": 528,
+      "selected_pair_count": 16,
+      "all_mean_loss": 0.24830281986531988,
+      "all_median_loss": 0.23249999999999998,
+      "all_q25_loss": 0.175,
+      "all_q75_loss": 0.30388888888888893,
+      "selected_mean_loss": 0.15395833333333334,
+      "selected_percentile": 0.16098484848484848,
+      "all_pairs_at_or_above_selected": 443
+    }
+  ],
+  "control_summary": [
+    {
+      "split": "internal_test",
+      "method": "ordinary6",
+      "full_ba": 0.7526353959405789,
+      "restricted_ba": 0.8921260066302164,
+      "competition_loss": 0.13949061068963736,
+      "recovered_rate": 0.13949061068963736,
+      "third_class_rate": 0.17093913009306033,
+      "pair_substitution_rate": 0.07642547396636067
+    },
+    {
+      "split": "internal_test",
+      "method": "conditional3",
+      "full_ba": 0.7507844940078147,
+      "restricted_ba": 0.8855789123593774,
+      "competition_loss": 0.1347944183515627,
+      "recovered_rate": 0.13479441835156272,
+      "third_class_rate": 0.17213326560522985,
+      "pair_substitution_rate": 0.0770822403869555
+    },
+    {
+      "split": "internal_test",
+      "method": "mixed6",
+      "full_ba": 0.7440201843919448,
+      "restricted_ba": 0.8856690043139515,
+      "competition_loss": 0.1416488199220066,
+      "recovered_rate": 0.1416488199220066,
+      "third_class_rate": 0.17741864030540463,
+      "pair_substitution_rate": 0.0785611753026505
+    },
+    {
+      "split": "official_test",
+      "method": "ordinary6",
+      "full_ba": 0.7540625,
+      "restricted_ba": 0.895,
+      "competition_loss": 0.1409375,
+      "recovered_rate": 0.1409375,
+      "third_class_rate": 0.1775,
+      "pair_substitution_rate": 0.06843750000000001
+    },
+    {
+      "split": "official_test",
+      "method": "conditional3",
+      "full_ba": 0.75125,
+      "restricted_ba": 0.895625,
+      "competition_loss": 0.144375,
+      "recovered_rate": 0.144375,
+      "third_class_rate": 0.1796875,
+      "pair_substitution_rate": 0.0690625
+    },
+    {
+      "split": "official_test",
+      "method": "mixed6",
+      "full_ba": 0.7531249999999999,
+      "restricted_ba": 0.8940625,
+      "competition_loss": 0.14093750000000002,
+      "recovered_rate": 0.1409375,
+      "third_class_rate": 0.1765625,
+      "pair_substitution_rate": 0.0703125
+    }
+  ],
+  "fixed_effects": {
+    "internal_test": {
+      "point": {
+        "oa": 0.7938885560215698,
+        "macro_f1": 0.7236679654658925,
+        "balanced_accuracy": 0.688637207396857,
+        "errors": 344
+      },
+      "reference": {
+        "oa": 0.8022768124625524,
+        "macro_f1": 0.7466978395342773,
+        "balanced_accuracy": 0.7132177522280893,
+        "errors": 330
+      },
+      "delta": {
+        "oa": -0.008388256440982622,
+        "macro_f1": -0.023029874068384748,
+        "balanced_accuracy": -0.024580544831232287
+      },
+      "delta_ci95": {
+        "oa": [
+          -0.014979029358897611,
+          -0.0017974835230677444
+        ],
+        "macro_f1": [
+          -0.04924391689672926,
+          -0.005426885339632429
+        ],
+        "balanced_accuracy": [
+          -0.04877937896086276,
+          -0.005855510066178853
+        ]
+      },
+      "fixes": 9,
+      "harms": 23,
+      "net_fixes": -14,
+      "signflip_p": 0.025487256371814093,
+      "direction_error_ordinary6": 58,
+      "direction_error_hetero6": 55
+    },
+    "official_test": {
+      "point": {
+        "oa": 0.7844559585492228,
+        "macro_f1": 0.7814711381778834,
+        "balanced_accuracy": 0.743030303030303,
+        "errors": 416
+      },
+      "reference": {
+        "oa": 0.783419689119171,
+        "macro_f1": 0.7780205950669352,
+        "balanced_accuracy": 0.739848484848485,
+        "errors": 418
+      },
+      "delta": {
+        "oa": 0.0010362694300517505,
+        "macro_f1": 0.0034505431109481677,
+        "balanced_accuracy": 0.0031818181818180635
+      },
+      "delta_ci95": {
+        "oa": [
+          -0.005181347150258975,
+          0.007253886010362698
+        ],
+        "macro_f1": [
+          -0.0025820358913394596,
+          0.010160091287246755
+        ],
+        "balanced_accuracy": [
+          -0.003668745045266736,
+          0.010595538418500921
+        ]
+      },
+      "fixes": 19,
+      "harms": 17,
+      "net_fixes": 2,
+      "signflip_p": 0.8730634682658671,
+      "direction_error_ordinary6": 86,
+      "direction_error_hetero6": 88
+    }
+  },
+  "conditional_groups": [
+    "rex",
+    "straight",
+    "vertical_back"
+  ],
+  "conditional_parameter_delta": {
+    "absolute": 7967,
+    "relative": 0.0047736286228378015
+  },
+  "pair_csv": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\github_repo\\all-class-competition-loss\\outputs\\competition_revision_pair_metrics_2026-12-13.csv",
+  "pair_mean_csv": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\github_repo\\all-class-competition-loss\\outputs\\competition_revision_pair_mean_2026-12-13.csv",
+  "all_pair_csv": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\github_repo\\all-class-competition-loss\\outputs\\competition_revision_all_pairs_2026-12-13.csv",
+  "control_csv": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\github_repo\\all-class-competition-loss\\outputs\\competition_revision_controls_2026-12-13.csv",
+  "selection_csv": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\github_repo\\all-class-competition-loss\\outputs\\competition_revision_selection_map_2026-12-13.csv",
+  "fdr_csv": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\github_repo\\all-class-competition-loss\\outputs\\competition_revision_fdr_sensitivity_2026-12-13.csv",
+  "fdr_summary": {
+    "tests": 28,
+    "bh_passed_tests": 12,
+    "by_passed_tests": 6,
+    "bh_unique_directions": 7,
+    "by_unique_directions": 4,
+    "by_directions": [
+      "ball->armchair",
+      "dining->straight",
+      "ladder_back->dining",
+      "morris->armchair"
+    ]
+  }
+}

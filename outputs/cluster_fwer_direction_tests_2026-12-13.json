@@ -1,0 +1,10 @@
+{
+  "bootstrap_replicates": 5000,
+  "tests": 28,
+  "method": "Object-level max-statistic bootstrap. Each replicate resamples one shared object set and recomputes all 28 architecture-direction worst-seed rates, preserving dependence across tests.",
+  "passing_tests": 2,
+  "passing_directions": [
+    "morris->armchair"
+  ],
+  "csv": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\github_repo\\all-class-competition-loss\\outputs\\cluster_fwer_direction_tests_2026-12-13.csv"
+}

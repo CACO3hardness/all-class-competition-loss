@@ -1,0 +1,211 @@
+{
+  "dataset_dir": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\work\\data\\Chair_clean70_15_15",
+  "out_dir": "C:\\Users\\24347\\Documents\\Codex\\2026-11-05\\jia\\work\\results\\Chair_clean70_15_15\\clean_controls\\conditional_random3",
+  "seed": 2,
+  "model": "pointnet2_ssg",
+  "epochs": 150,
+  "epoch_limit": null,
+  "batch_size": 24,
+  "eval_batch_size": 32,
+  "learning_rate": 0.01,
+  "momentum": 0.9,
+  "weight_decay": 0.0001,
+  "selection_min_support": 20,
+  "width_preset": "base",
+  "train_fraction": 1.0,
+  "geometry_gate": false,
+  "geometry_fusion": false,
+  "geometry_expert": false,
+  "geometry_pooling": false,
+  "hierarchy_groups": [
+    [
+      20,
+      25,
+      28
+    ],
+    [
+      0
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      8
+    ],
+    [
+      9
+    ],
+    [
+      10
+    ],
+    [
+      11
+    ],
+    [
+      12
+    ],
+    [
+      13
+    ],
+    [
+      14
+    ],
+    [
+      15
+    ],
+    [
+      16
+    ],
+    [
+      17
+    ],
+    [
+      18
+    ],
+    [
+      19
+    ],
+    [
+      21
+    ],
+    [
+      22
+    ],
+    [
+      23
+    ],
+    [
+      24
+    ],
+    [
+      26
+    ],
+    [
+      27
+    ],
+    [
+      29
+    ],
+    [
+      30
+    ],
+    [
+      31
+    ],
+    [
+      32
+    ]
+  ],
+  "residual_correction": false,
+  "multi_partition_groups": "",
+  "residual_classes": "",
+  "init_checkpoint": "",
+  "freeze_backbone_after_init": false,
+  "protect_init_checkpoint": false,
+  "distill_logits": "",
+  "distill_weight": 1.0,
+  "distill_temperature": 2.0,
+  "distill_routed_only": false,
+  "hierarchy_base_weight": 0.5,
+  "hierarchy_conditioned_weight": 1.0,
+  "hierarchy_group_weight": 0.1,
+  "hierarchy_output_blend": 1.0,
+  "adjacency_pairs": "",
+  "adjacency_weight": 0.2,
+  "adjacency_target_margin": 0.5,
+  "num_workers": 0,
+  "cpu_threads": 4,
+  "progress_every": 50,
+  "no_preload": false,
+  "device": "cuda",
+  "no_amp": false,
+  "resume": true,
+  "hierarchy_groups_file": "C:\\Users\\24347\\Documents\\Codex\\2026-10-28\\x\\work\\diagnostic\\configs\\chair_c4_random3_groups.json",
+  "multi_partition_count": 0,
+  "parameters": 1676928,
+  "input_channels": 3,
+  "ball_query_mode": "official",
+  "fps_mode": "precomputed",
+  "optimizer": "SGD",
+  "scheduler": "CosineAnnealingLR",
+  "eta_min": 0.0001,
+  "augmentation": "official random dropout + scale + shift",
+  "train_split": "train (fixed from official train only)",
+  "validation_split": "val (fixed from official train only)",
+  "test_split": "official test, evaluated once",
+  "dataset_metadata": {
+    "dataset": "FG3D",
+    "category": "Chair",
+    "num_points": 1024,
+    "validation_fraction": 0.15,
+    "validation_seed": 0,
+    "class_to_idx": {
+      "armchair": 0,
+      "ball": 1,
+      "bar_stool": 2,
+      "barber": 3,
+      "barcelona": 4,
+      "bench": 5,
+      "bistro": 6,
+      "butterfly": 7,
+      "cantilever": 8,
+      "captain": 9,
+      "club": 10,
+      "dining": 11,
+      "easy": 12,
+      "emaes": 13,
+      "foot_stool": 14,
+      "high": 15,
+      "ladder_back": 16,
+      "lawn": 17,
+      "longue": 18,
+      "morris": 19,
+      "rex": 20,
+      "rocker": 21,
+      "sacco": 22,
+      "scissors": 23,
+      "sofa": 24,
+      "straight": 25,
+      "swivel": 26,
+      "tablet_armed": 27,
+      "vertical_back": 28,
+      "wassily": 29,
+      "wheel": 30,
+      "yacht": 31,
+      "zigzag": 32
+    },
+    "num_objects": 13054,
+    "num_train": 7786,
+    "num_val": 1669,
+    "num_test": 1669,
+    "split_source": {
+      "development_pool": "official train objects only",
+      "official_test": "untouched external confirmation only"
+    },
+    "split_protocol": "deterministic stratified object-level 70/15/15",
+    "split_seed": 20261107,
+    "test_fraction": 0.15,
+    "num_official_test": 1930
+  },
+  "torch_version": "2.11.0+cu128",
+  "cuda_version": "12.8",
+  "device_name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}

@@ -1,0 +1,26 @@
+{
+  "num_objects": 13054,
+  "features": [
+    "linearity",
+    "planarity",
+    "scattering",
+    "curvature",
+    "normal_variation",
+    "local_density"
+  ],
+  "statistics": [
+    "mean",
+    "std",
+    "p10",
+    "p25",
+    "p50",
+    "p75",
+    "p90"
+  ],
+  "scales": [
+    16,
+    32,
+    64
+  ],
+  "output": "C:\\Users\\24347\\Documents\\Codex\\2026-10-28\\x\\work\\data\\fg3d\\Chair_1024\\geometry_features.npz"
+}
