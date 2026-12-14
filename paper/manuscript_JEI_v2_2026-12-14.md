@@ -575,7 +575,9 @@ available from the corresponding author on reasonable request.
 
 ## Code availability
 
-The implementation is available from the corresponding author upon reasonable request.
+The analysis code, frozen prediction files and reported summary tables are
+publicly available at https://github.com/CACO3hardness/all-class-competition-loss
+(version v1.0.0).
 
 ## AI use disclosure
 
